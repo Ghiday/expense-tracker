@@ -1,0 +1,6 @@
+id,description,amount,category,month
+1,Lunch,20,undefined,undefined
+2,Dinner,30,undefined,undefined
+3,Diner,10,undefined,6
+4,Lunch,20,food,6
+5,Movie,39,movie,6
